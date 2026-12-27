@@ -33,6 +33,7 @@ SimpleCalc is a calculator with exact maths, a scientific pad and history, plus 
 - **Familiar keys:** The keys are the same size and layout as a standard phone calculator, with a light tap as you press them.
 - **Home screen widget:** A working calculator on your home screen, and a quick-settings tile that opens SimpleCalc from anywhere.
 - **Your look:** Light, dark and black themes, six colours, and animations you can turn off.
+- **Eleven languages:** English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese. Pick one in Settings > General > Language, or choose Automatic to follow your phone.
 
 ### Privacy
 
